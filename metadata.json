@@ -1,0 +1,6 @@
+{
+  "name": "Markcraft",
+  "description": "Precision vector logo maker and brand identity studio with live SVG preview and high-DPI font-accurate PNG/SVG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
